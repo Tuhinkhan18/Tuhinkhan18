@@ -33,5 +33,5 @@ I help brands, founders, and creators build active online communities, stay cons
 
 ## Contact
 * **Portfolio:** [[Tuhin Khan]](https://onemarketers.com/freelancers/95)
-* **LinkedIn:** [https://linkedin.com/in/your-profile]
-* **Email:** [your-email@example.com]
+* **LinkedIn:** [[Tuhin Khan]](https://www.linkedin.com/in/tuhin-khan-ab78a63a0/)
+* **Email:** tuhinkhmakp@gmail.com
